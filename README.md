@@ -17,7 +17,7 @@ Complete end-to-end implementation, containerization, Kubernetes deployment, Pro
 | **Docker Hub Username** | [`abhinendrakumar`](https://hub.docker.com/u/abhinendrakumar) |
 | **Upstream Instructor Repo** | https://github.com/atindeRR/SSED-ESE-Set-B |
 | **Forked Repository URL** | https://github.com/Abhinendra-githu/SSED-ESE-Set-B |
-| **Pull Request URL** | _Pending update upon PR creation_ |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-B/pull/102 |
 | **Docker Hub Backend Image** | https://hub.docker.com/r/abhinendrakumar/food-ordering-backend (`:1.0`, `:latest`) |
 | **Docker Hub Frontend Image** | https://hub.docker.com/r/abhinendrakumar/food-ordering-frontend (`:1.0`, `:latest`) |
 | **Evidence PDF Report** | [`SSED_ESE_SetB_Abhinendra_Kumar_2400291530008_Report.pdf`](./SSED_ESE_SetB_Abhinendra_Kumar_2400291530008_Report.pdf) |
